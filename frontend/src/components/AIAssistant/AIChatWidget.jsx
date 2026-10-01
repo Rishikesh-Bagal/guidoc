@@ -39,7 +39,7 @@ export default function AIChatWidget() {
     setIsLoading(true);
 
     try {
-      const response = await axios.post('http://localhost:5000/api/v1/ai/chat', {
+      const response = await axios.post(`${import.meta.env.VITE_API_URL || 'http://localhost:5000/api/v1'}/ai/chat`, {
         message: text
       });
       
